@@ -1,5 +1,18 @@
 ﻿# RecruitFlow AI
 
+[![Status](https://img.shields.io/badge/Status-Planned%20%2F%20In%20Development-orange.svg)](https://github.com/NohaCode-lab/RecruitFlow-AI)
+[![Architecture](https://img.shields.io/badge/Architecture-Evidence%20Matching%20AI-blue.svg)](https://github.com/NohaCode-lab/RecruitFlow-AI)
+[![Ethics](https://img.shields.io/badge/AI%20Governance-Human--In--The--Loop-brightgreen.svg)](https://github.com/NohaCode-lab/RecruitFlow-AI)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB.svg?logo=python&logoColor=white)](https://python.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![LangGraph](https://img.shields.io/badge/LangGraph-Agentic%20Workflows-FF6F00.svg)](https://langchain.com)
+[![React](https://img.shields.io/badge/React-19.x-20B2AA.svg?logo=react&logoColor=white)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Vector Search](https://img.shields.io/badge/Vector%20Search-Semantic%20Match-9333EA.svg)](https://github.com/NohaCode-lab/RecruitFlow-AI)
+[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED.svg?logo=docker&logoColor=white)](https://www.docker.com)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+
 An agentic AI platform for recruitment operations, candidate matching, evidence-based evaluation, and recruiter workflow automation.
 
 > 🚧 **Status: Planned / In Development**
